@@ -101,7 +101,7 @@ Machine Learning System/
 
 ## 🧾 Dataset and preprocessing
 
-The EDA script identifies the data as the **Statlog (German Credit Data)** set from the UCI Machine Learning Repository, provided by Prof. Hofmann and donated on 16 November 1994 (original symbolic file `german.data`).
+The EDA script identifies the data as the **Statlog (German Credit Data)** set from the UCI Machine Learning Repository, provided by Prof. Hans Hofmann and donated on 16 November 1994 (original symbolic file `german.data`).
 
 | Property | Value |
 | --- | --- |
