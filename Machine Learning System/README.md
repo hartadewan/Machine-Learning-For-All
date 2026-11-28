@@ -547,6 +547,3 @@ GRAFANA_SMTP_PASSWORD=<smtp-app-password>
 - **Dataset:** Hofmann, H. (1994). *Statlog (German Credit Data)*. UCI Machine Learning Repository. <https://archive.ics.uci.edu/dataset/144>
 - **Experiment tracking**, as recorded in [`Building Model/DagsHub.txt`](Building%20Model/DagsHub.txt): <https://dagshub.com/hartadewan/mlflow-tracking-ui>
 - **Container image**, as recorded in [`Workflow-CI/MLProject/DockerHub.txt`](Workflow-CI/MLProject/DockerHub.txt): <https://hub.docker.com/repository/docker/hartadewan99/credit-scoring-model/>
-- **DagsHub client authentication** (`DAGSHUB_USER_TOKEN`): <https://dagshub.com/docs/client/reference/auth>
-
-The DagsHub and Docker Hub links are reproduced from the supplied files; their availability was not checked. **No license file ships in this archive**, so no license is stated here. Check the UCI page for the dataset's terms of use.
