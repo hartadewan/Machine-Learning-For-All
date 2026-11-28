@@ -13,8 +13,6 @@ An end-to-end MLOps pipeline that classifies applicants in the UCI Statlog (Germ
 
 <sub>Badge versions are the pins used by the CI workflow and the serving image. <code>Building Model/requirements.txt</code> records a different set; see <a href="#-quick-start">Quick start</a>.</sub>
 
-> [!NOTE]
-> **Reviewed from source.** This README is based on a static review of the shipped scripts, CSVs, evaluation artifacts, model metadata and workflow/service configuration. The commands below follow from that source and were **not executed** while preparing this document. Screenshots are treated as historical records of what was captured, not as evidence of the current state of any external service.
 
 **Contents:** [Overview](#-overview) · [Layout](#-repository-layout) · [Data](#-dataset-and-preprocessing) · [Training](#-training-and-experiment-tracking) · [Results](#-holdout-results) · [Quick start](#-quick-start) · [CI](#-ci-and-image-publishing) · [Serving and monitoring](#-serving-and-monitoring) · [Evidence](#-captured-evidence) · [Setup notes](#-archive-setup-notes) · [Provenance](#-provenance-and-license)
 
