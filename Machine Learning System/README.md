@@ -57,31 +57,31 @@ The same prepared CSVs are copied into each stage folder (identical SHA-256; see
 Machine Learning System/
 ├── README.md
 ├── Experiment Output/
-│   ├── credit_scoring_raw.csv                 # raw German Credit data, no header
+│   ├── credit_scoring_raw.csv                 
 │   └── preprocessing/
-│       ├── Experiment_German Credit Data.py   # EDA + preprocessing (# %% cell script)
-│       ├── automate.py                        # CLI preprocessing pipeline
-│       └── credit_scoring_preprocessing/      # train.csv (800) · test.csv (200)
+│       ├── Experiment_German Credit Data.py   
+│       ├── automate.py                        
+│       └── credit_scoring_preprocessing/      
 ├── Building Model/
-│   ├── modelling.py                           # baseline RF + MLflow autolog
-│   ├── modelling_tuning.py                    # GridSearchCV RF + manual logging
+│   ├── modelling.py                           
+│   ├── modelling_tuning.py                    
 │   ├── requirements.txt · DagsHub.txt
-│   ├── credit-scoring_preprocessing/          # copy of train.csv / test.csv
-│   ├── artifacts/                             # metrics, report, plots, estimator.html
+│   ├── credit-scoring_preprocessing/          
+│   ├── artifacts/                             
 │   └── screenshot_dashboard.jpg · screenshot_artifact (skilled).png
-├── Workflow-CI/                               # intended repository root for CI
+├── Workflow-CI/                               
 │   ├── .github/workflows/main.yml
 │   ├── README.md
 │   └── MLProject/
 │       ├── MLProject · conda.yaml · modelling.py · DockerHub.txt
-│       └── credit_scoring_preprocessing/      # copy of train.csv / test.csv
+│       └── credit_scoring_preprocessing/      
 └── Monitoring and Logging/
     ├── 7.inference.py · 3.prometheus_exporter.py
     ├── Dockerfile · docker-compose.yml
-    ├── 2.prometheus.yml                       # identical to Prometheus/prometheus.yml
+    ├── 2.prometheus.yml                       
     ├── Prometheus/prometheus.yml
     ├── Grafana/provisioning/datasources/prometheus.yml
-    ├── Additional file/model/                 # MLflow model bundle
+    ├── Additional file/model/                 
     └── Serving proof/ · Prometheus monitoring evidence/
         Grafana monitoring evidence/ · Grafana alerting evidence/
 ```
